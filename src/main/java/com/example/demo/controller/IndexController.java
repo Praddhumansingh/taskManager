@@ -5,8 +5,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 @Controller
 public class IndexController {
     // home page
-    @GetMapping("/")
+    @GetMapping("/index")
     public String home() {
         return "index";
+
     }
+
 }
+
