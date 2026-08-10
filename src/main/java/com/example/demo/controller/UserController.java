@@ -4,7 +4,6 @@ import com.example.demo.dto.User;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -20,6 +19,7 @@ public class UserController {
         String query = "INSERT INTO users (name, email, password) VALUES (?, ?, ?)";
 
         PreparedStatement ps = connection.prepareStatement(query);
+
         ps.setString(1, user.getName());
         ps.setString(2, user.getEmail());
         ps.setString(3, user.getPassword());

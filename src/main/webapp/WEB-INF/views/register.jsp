@@ -107,7 +107,7 @@
             <label>Username</label>
             <input type="text"
                    name="name"
-                   placeholder="name"
+                   placeholder="Enter UserName"
                    required>
         </div>
 
