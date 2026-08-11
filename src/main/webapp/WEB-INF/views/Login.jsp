@@ -101,10 +101,12 @@
 
     <p>Login to manage your tasks</p>
 
-    <form action="/login" method="post">
+    <!-- Login Form -->
+    <form action="/Login" method="post">
 
         <div class="input-group">
             <label>Username</label>
+
             <input type="text"
                    name="username"
                    placeholder="Enter username"
@@ -113,6 +115,7 @@
 
         <div class="input-group">
             <label>Password</label>
+
             <input type="password"
                    name="password"
                    placeholder="Enter password"

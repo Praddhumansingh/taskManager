@@ -29,6 +29,6 @@ public class UserController {
             System.out.println("User successfully registered");
         }
 
-        return "login";
+        return "Login";
     }
 }
