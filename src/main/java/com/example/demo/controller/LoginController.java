@@ -40,6 +40,7 @@ public class LoginController {
 
             model.addAttribute("email", email);
 //            return "redirect:/index?email=" + email;
+
                return "index";
         }
 

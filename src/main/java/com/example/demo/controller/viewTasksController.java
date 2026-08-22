@@ -33,15 +33,12 @@ public class viewTasksController {
             t.setTitle(rs.getString("title"));
             t.setDescription(rs.getString("description"));
             t.setStatus(rs.getString("status"));
-
             l.add(t);
-
             System.out.println("ID = " + rs.getInt("id"));
             System.out.println("Title = " + rs.getString("title"));
             System.out.println("Description = " + rs.getString("description"));
             System.out.println("Status = " + rs.getString("status"));
         }
-
             model.addAttribute("taskList", l);
 
         return "/viewTasks";
