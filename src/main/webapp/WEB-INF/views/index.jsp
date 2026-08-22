@@ -100,10 +100,12 @@ p{
 <h2>Welcome</h2>
 
 <p>Manage your daily tasks quickly and easily.</p>
-
 <a href="addTasks" class="btn">Add New Task</a>
 
-<a href="viewTasks" class="btn">View All Tasks</a>
+${email}
+<a href="/viewTasks/${email}" class="btn">View All Tasks</a>
+
+</a>
 
 <div class="footer">
 

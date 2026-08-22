@@ -120,10 +120,9 @@ textarea{
 
 <h2>Add New Task</h2>
 
-<form action="saveTask" method="post">
+<form action="/saveTask" method="post">
 
 <label>Task Title</label>
-
 <input type="text" name="title" required>
 
 <label>Description</label>
@@ -134,9 +133,11 @@ textarea{
 
 <select name="status">
 
-<option>Pending</option>
+    <option value="PENDING">Pending</option>
 
-<option>Completed</option>
+    <option value="IN_PROGRESS">In Progress</option>
+
+    <option value="COMPLETED">Completed</option>
 
 </select>
 
@@ -144,7 +145,7 @@ textarea{
 
 </form>
 
-<a href="/" class="back">⬅ Back to Home</a>
+<a href="/index" class="back">⬅ Back to Home</a>
 
 </div>
 

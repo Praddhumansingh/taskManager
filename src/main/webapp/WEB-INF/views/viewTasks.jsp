@@ -1,5 +1,5 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <!DOCTYPE html>
 <html>
 <head>
@@ -111,32 +111,22 @@ tr:nth-child(even){
     <th>Action</th>
 </tr>
 
+<c:forEach var="task" items="${taskList}">
+
 <tr>
-    <td>1</td>
-    <td>Learn Spring</td>
-    <td>Practice Spring Boot Project</td>
-    <td>Pending</td>
+    <td>${task.id}</td>
+    <td>${task.title}</td>
+    <td>${task.description}</td>
+    <td>${task.status}</td>
     <td>
-        <a href="editTask" class="btn edit">Edit</a>
-        <a href="#" class="btn delete">Delete</a>
+        <a href="/editTask?id=${task.id}" class="btn edit">Edit</a>
+        <a href="/deleteTask?id=${task.id}" class="btn delete">Delete</a>
     </td>
 </tr>
 
-<tr>
-    <td>2</td>
-    <td>MySQL</td>
-    <td>Create Database</td>
-    <td>Completed</td>
-    <td>
-        <a href="editTask" class="btn edit">Edit</a>
-        <a href="#" class="btn delete">Delete</a>
-    </td>
-</tr>
+</c:forEach>
 
 </table>
-
-<a href="/" class="back">Back to Home</a>
-
 </div>
 
 </body>
