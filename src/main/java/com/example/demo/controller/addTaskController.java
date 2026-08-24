@@ -15,6 +15,12 @@ import java.sql.PreparedStatement;
 public class addTaskController {
 
     @GetMapping("/addTasks/{email}")
+//    @GetMapping("/addTasks/{aman}")
+//
+//    public String addTaskPage(@PathVariable String aman, Model model) {
+//        model.addAttribute("aman", aman);
+//        return "addTasks";
+//    }
     public String addTaskPage(@PathVariable String email, Model model) {
         model.addAttribute("email", email);
         return "addTasks";
@@ -25,13 +31,13 @@ public class addTaskController {
         Class.forName("com.mysql.cj.jdbc.Driver");
         Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/taskdb","root","556655");
         String query = "INSERT INTO tasks (title, description, status, email) VALUES (?, ?, ?, ?)";
-      //  String query = "INSERT INTO tasks (title, description, status) VALUES (?, ?, ?)";
+       // String query = "INSERT INTO tasks (title, description, status, aman) VALUES (?, ?, ?, ?)";
         PreparedStatement ps = connection.prepareStatement(query);
         ps.setString(1, task.getTitle());
         ps.setString(2, task.getDescription());
         ps.setString(3, task.getStatus());
-        ps.setString(4, email);
-        model.addAttribute("email", email);
+        ps.setString(4, email);//(4,aman)
+        model.addAttribute("email", email);//("email",aman)
 
         int update = ps.executeUpdate();
 

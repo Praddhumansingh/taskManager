@@ -34,11 +34,11 @@ public class LoginController {
         ps.setString(1, login.getUsername());
         ps.setString(2, login.getPassword());
         ResultSet rs = ps.executeQuery();
-        if (rs.next()) {
-            System.out.println("Login successful");
-            String email = rs.getString("email");
+        if (rs.next()) { //yahan ye ho raha hai"SELECT * FROM users WHERE name = ? AND password = ?"; ye query naam aur password to laayegi aur saath  mai email "*" ki wajha sai
+            System.out.println("Login successful");// ye poori row utha kar k "rs." mai store kar dega
+            String email = rs.getString("email");//fir hum "rs." sai email naam ka column le lenge aur
 
-            model.addAttribute("email", email);
+            model.addAttribute("email", email); //model object mai store ho jaayegi
 //            return "redirect:/index?email=" + email;
 
                return "index";
