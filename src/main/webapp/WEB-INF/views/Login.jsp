@@ -101,17 +101,22 @@
 
     <p>Login to manage your tasks</p>
 
-    <!-- Login Form -->
+                                                     <!-- Login Form -->
     <form action="/Login" method="post">
 
-        <div class="input-group">
-            <label>Username</label>
+   <div class="input-group">
+       <label>Username</label>
 
-            <input type="text"
-                   name="username"
-                   placeholder="Enter username"
-                   required>
-        </div>
+       <input type="text"
+              name="username"
+              placeholder="Enter username"
+              required
+              pattern="[A-Za-z]+"
+              title="Type Letters only please">
+                <span style="color:red;">
+                      ${usernameError}
+                  </span>
+   </div>
 
         <div class="input-group">
             <label>Password</label>
@@ -120,6 +125,10 @@
                    name="password"
                    placeholder="Enter password"
                    required>
+                   <span style="color:red;">
+                                    ${passwordError}
+                                </span>
+
         </div>
 
         <button type="submit" class="login-btn">

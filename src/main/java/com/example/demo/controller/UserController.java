@@ -23,8 +23,8 @@ public class UserController {
         ps.setString(1, user.getName());
         ps.setString(2, user.getEmail());
         ps.setString(3, user.getPassword());
-        int update = ps.executeUpdate();
 
+        int update = ps.executeUpdate();
         if (update == 1) {
             System.out.println("User successfully registered");
         }
